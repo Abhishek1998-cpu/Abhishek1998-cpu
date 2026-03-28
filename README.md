@@ -86,7 +86,7 @@
 
 ## 📫 Let's Connect
 
-* 💼 LinkedIn: (Add your link)
+* 💼 LinkedIn: https://www.linkedin.com/in/abhishek-verma-b790921a0/
 * 📧 Email: [abhishekverma998@gmail.com](mailto:abhishekverma998@gmail.com)
 * 🐙 GitHub: https://github.com/Abhishek1998-cpu
 
