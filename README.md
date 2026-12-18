@@ -116,6 +116,10 @@ Full stack software engineer with **4+ years** in web development, specializing 
 - **Performance:** SSR where it matters, splitting and memoization, and fast **commerce** surfaces.  
 - **Clear delivery:** from **KBA/IB** banking flows to **coupons**, **recommendations**, and **wallet** integrations.
 
+## Live Web Projects
+- **[ClickSpeed.xyz](https://clickspeed.xyz/)** — Free zero-latency browser suite for testing mouse CPS, double-click switch chatter, 
+  8K polling rate, DPI accuracy, and keyboard latency (built with Next.js).
+
 ---
 
 <div align="center">
